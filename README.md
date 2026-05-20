@@ -1,0 +1,1 @@
+# event-platform-bo-frontend
